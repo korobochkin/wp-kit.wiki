@@ -1,0 +1,1 @@
+The components which work with data. For example: Options, Transients and Post Meta.
