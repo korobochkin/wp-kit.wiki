@@ -4,22 +4,22 @@ WIP: This page is not finished yet!
 
 Data Components are the components which work with data. For example: Options (+ Settings), Transients and PostMeta. Все они схожи с друг другом, но имеют свои отличительные особенности обусловленные их дизайном и назначением.
 
-  * The key difference between Options, Transients and PostMeta objects  
-  * Компоненты
-    * Options (+ Settings)
-    * PostMeta
-    * Transients
-  * Data Transformers
-  * Validation and Constraints
-  * Default values
-  * Predefined types of values
+* The key difference between Options, Transients and PostMeta objects  
+* Компоненты
+  * Options (+ Settings)
+  * PostMeta
+  * Transients
+* Data Transformers
+* Validation and Constraints
+* Default values
+* Predefined types of values
 
-  * Существующие типы данных
-    * Abstract
-    * String
-    * Numeric (for integer and floats)
-    * Bool
-    * DateTime
+* Существующие типы данных
+  * Abstract
+  * String
+  * Numeric (for integer and floats)
+  * Bool
+  * DateTime
 
 ## The key difference between Options, Transients and PostMeta objects
 
