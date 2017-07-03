@@ -5,7 +5,7 @@ You can find here materials (documentation) for fully understand how WP Kit work
 # Data Components
 * Options
 * Transients
-* Post Meta
+* PostMeta
 
 ## Data Transformers
 
@@ -13,4 +13,4 @@ Objects which can transform your data in different types. For example you saving
 
 ## Special Data Components
 
-Each data component have three special predefined types. Actually all of them (from Options, Transients and Post Meta) are the same. And difference with plain Option class in only it have predefined **Data Transfomer**, default value, and Constraints.
+Each data component have three special predefined types. Actually all of them (from Options, Transients and PostMeta) are the same. And difference with plain Option class in only it have predefined **Data Transfomer**, default value, and Constraints.
