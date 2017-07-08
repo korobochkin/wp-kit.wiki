@@ -51,9 +51,10 @@ $myOption->get();
 $errors = $myOption
   ->set('new value for option')
   ->isValid();
-if(empty($errors)) {
-  $myOption->flush();
-} else {
+if(0 !== count($violations)) {
   // Show errors
+} else {
+  // We can save value into WordPress (DB or object cache)
+  $myOption->flush();
 }
 ```
