@@ -31,7 +31,7 @@ $myValue = get_option('my_awesome_option', 'Your default value');
 
 WP Kit предоставляет хорошее решение этой проблемы. Каждый раз, когда вы создаете новый объект для очередного DataComponent вы можете задать значение по умолчанию прямо внутри констурктора этого объекта.
 
-``php
+```php
 use Symfony\Component\Validator\Constraints;
 use Korobochkin\WPKit\Options\AbstractOption;
 
@@ -47,7 +47,7 @@ class MyAwesomeOption extends AbstractOption {
 
 Теперь каждый раз вызывая `get()` вы можете быть уверены что получите значение, а не false, если оно отсутствует.
 
-``php
+```php
 $myAwesomeOption = mew MyAwesomeOption();
 
 // This will return 'My default value'.
