@@ -62,3 +62,28 @@ if(0 !== count($violations)) {
   $myOption->flush();
 }
 ```
+
+Как вы могли заметить в примере выше для сохранения данных используется метод `flush()`.
+
+```php
+$myOption
+  ->set('new value for option')
+  ->flush();
+```
+
+Но если вы хотите сразу сохранить значение можно использовать `updateValue()`.
+
+```php
+$myOption
+  ->updateValue('new value for option');
+```
+
+Данный метод может принимать дополнительные аргументы. Они отличаются в зависимости от типа объекта.
+
+```php
+$myOption
+  ->updateValue('new value', boolean $autoload);
+
+$myTransient
+    ->updateValue('new value', int $expiration);
+```
