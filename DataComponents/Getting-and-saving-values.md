@@ -87,3 +87,15 @@ $myOption
 $myTransient
   ->updateValue('new value', int $expiration);
 ```
+
+## Получение определенного значения
+
+Иногда может понадобится получить определнные данные не используя логику и магию `get()`. Для каждого из трех значений есть свой метод.
+
+```php
+$myOption->getDefaultValue();
+
+$myOption->getLocalValue();
+
+$myOption->getValueFromWordPress();
+```
