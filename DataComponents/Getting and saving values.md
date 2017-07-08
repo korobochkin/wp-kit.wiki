@@ -48,13 +48,17 @@ $myOption->get();
 Для того чтобы сохранить значение локально, но не сохранять его внутри WordPress можно использовать такой код.
 
 ```php
-$errors = $myOption
+$violations = $myOption
   ->set('new value for option')
   ->isValid();
+
 if(0 !== count($violations)) {
-  // Show errors
+  // There are errors, now you can show them
+  foreach ($violations as $violation) {
+    echo $violation->getMessage() . '<br>';
+  }
 } else {
-  // We can save value into WordPress (DB or object cache)
+  // We can save value into WordPress
   $myOption->flush();
 }
 ```
