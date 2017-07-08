@@ -3,9 +3,9 @@ WIP: This page is not finished yet!
 Data Components are the components which work with data. WP Kit включает в себя набор классов для нескольких типов данных WordPress: Options (+ Settings), Transients and PostMeta. Все они схожи с друг другом, но имеют свои отличительные особенности обусловленные их дизайном и назначением.
 
 ## Subsections
-  * [Validation and Constraints](Validation-and-Constraints) 
-  * [Default values](Default-values) 
-  * [Data Transformers](Data-Transformers) 
+  * [Validation and Constraints](Validation-and-Constraints)  
+  * [Default values](Default-values)  
+  * [Data Transformers](Data-Transformers)  
 
 * Компоненты
   * Options (+ Settings)
