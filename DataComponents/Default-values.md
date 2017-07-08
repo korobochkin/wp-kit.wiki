@@ -45,7 +45,7 @@ class MyAwesomeOption extends AbstractOption {
 }
 ```
 
-Теперь каждый раз вызывая `get()` вы можете быть уверены что получите значение, а не false, если оно отсутствует.
+Теперь каждый раз вызывая `get()` вы можете быть уверены что получите значение, а не `false`, если оно отсутствует.
 
 ```php
 $myAwesomeOption = mew MyAwesomeOption();
