@@ -11,7 +11,7 @@ Data Components are the components which work with data. WP Kit включает
   * PostMeta
   * Transients
 * Data Transformers
-* [Validation and Constraints](DataComponents/ValidationAndConstraints.md)
+* [Validation and Constraints](ValidationAndConstraints)
 * Default values
 * Predefined types of values
 
