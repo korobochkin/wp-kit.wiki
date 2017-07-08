@@ -85,5 +85,5 @@ $myOption
   ->updateValue('new value', boolean $autoload);
 
 $myTransient
-    ->updateValue('new value', int $expiration);
+  ->updateValue('new value', int $expiration);
 ```
