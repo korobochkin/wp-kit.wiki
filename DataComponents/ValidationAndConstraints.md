@@ -79,19 +79,18 @@ class MyAwesomeOption extends AbstractOption {
 
   // your option constructor
 
-	public function buildConstraint() {
-		return array(
-			new Constraints\NotNull(),
-			new Constraints\Length(array(
+  public function buildConstraint() {
+    return array(
+      new Constraints\NotNull(),
+      new Constraints\Length(array(
         'min' => 2,
         'max' => 10,
         'minMessage' => 'Your custom message for min error.',
         'maxMessage' => 'Your custom message for max error.',
-			)),
-		);
-	}
+      )),
+    );
+  }
 }
-
 ```
 
 ## Валидаторы
