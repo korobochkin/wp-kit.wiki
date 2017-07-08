@@ -4,7 +4,7 @@
 // Getting not existed in DB value.
 $myValue = get_option('my_awesome_option');
 
-// And each you need write your check.
+// And each time you need write your check.
 if(!$myValue) {
   // Actually get the value!
   $myValue = ...
