@@ -2,7 +2,7 @@ Options and Settings классы созданы для работы с опци
 
 ## Options
 
-Как и в других DataComponents вы можете создавать отдельные классы, описывающие отдельные опции. Все необходимые данные можно описывать в методе `__constructor()`.
+Как и в других DataComponents вы можете создавать отдельные классы, описывающие отдельные опции. Все необходимые параметры можно описывать в методе `__constructor()`.
 
 ```php
 namespace Your\Product\Options;
@@ -13,9 +13,9 @@ class YourOption extends AbstractOption {
 
   public function __constructor() {
     $this
-      ->setName('your_product_your_option')
+      ->setName('your_product_prefix_your_option')
 
-      // Autoload is true by default but you set false.
+      // Autoload is true by default but you can set false.
       ->setAutoload(true);
   }
 
@@ -32,3 +32,12 @@ class YourOption extends AbstractOption {
   }
 }
 ```
+
+## Сохранение значение
+
+Кроме стандартного метода `flush()` вы можете использовать метод `updateValue()`, который позволяет указывать два аргумента.
+
+```php
+$myOption->updateValue('new value', boolean $autoload);
+```
+Несмотря на это лучше задавать параметр автозагрузки внутри `__constructor()`.
