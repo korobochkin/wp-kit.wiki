@@ -10,6 +10,7 @@
 > * `Korobochkin\WPKit\Options\Option`
 > * `Korobochkin\WPKit\PostMeta\PostMeta`
 > * `Korobochkin\WPKit\Transients\Transient`
+>
 > С их помощью можно задавать Constraints динамически или обойтись без них вовсе. 
  
 ## Options
