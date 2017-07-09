@@ -113,7 +113,10 @@ $myOption
   // Удаляет значение только из WordPress
   ->deleteFromWP()
 
-  // In case if you want reset default value
+  // In case if you want reset local value
   ->setLocalValue(null)
+
+  // Resetting default value
+  ->setDefaultValue(null)
 ;
 ```
