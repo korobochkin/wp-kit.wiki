@@ -12,7 +12,8 @@ class YourTransient extends Transient {
       ->setName('your_product_prefix_your_transient')
 
       // Number of seconds after transient will expire
-      // Constants like HOUR_IN_SECONDS defined by WordPress core in wp-includes/default-constants.php.
+      // Constants like HOUR_IN_SECONDS defined by WordPress core
+      // in wp-includes/default-constants.php.
       ->setExpiration(HOUR_IN_SECONDS);
   }
 }
