@@ -6,7 +6,7 @@ Data Components are the components which work with data. WP Kit включает
   * [Validation and Constraints](Validation-and-Constraints)
   * [Default values](Default-values)
   * [Data Transformers](Data-Transformers)
-  * Components
+  * [Components](Different-DataComponents)
     * [Options (+ Settings)](Options)
     * [PostMeta](PostMeta)
     * [Transients](Transients)
@@ -32,16 +32,6 @@ Options, Transients and PostMeta это потрясающие части WordPr
 **4. Удаление данных.** Как часто вы видели плагины, которые удаляют за собой все настройки? Я считаю, что это вызвано тем, что использование всех этих данных разбросано по всему коду и вспомнить все названия сложно и лень. Было бы здорово, если все имена хранились в одном месте и можно было вызвать `deleteAll()` во время удаления плагина?
 
 **5. Имена нужно писать вручную. Нет autocomplete.** Каждый раз сохраняя или получая данные необходимо вручную написать имя данных. Из-за этого многие авторы делают названия своих данных без префиксов или просто дают странные названия в разной стилистике.
-
-## The key difference between Options, Transients and PostMeta objects
-
-Options и Settings предназначены для работы с опциями, доступ к которым обычно осуществляется с помощью функций `update_option()`, `get_option()` и `delete_option()`.
-
-`Settings` работают в связи с `Options` и предназначены для связки `Options` с WordPress Settings API. По факту они дают возможность дополнительно задать option group, что делает работу с `Options` еще удобнее если вы позволяете изменять их на страницах настроек вашего плагина.
-
-Transients в отличие от `Options` работают с транзиентами. Их отличительная особенность от `Options` в том, что они имеют время экспирации. Вы могли сталкиваться с временем экспирации при вызове функции `update_transient(mixed $value, int $expiration)`. Здесь помимо самого значения мы привыкли передавать время экспирации в качестве второго аргумента. Похожая механика может быть использована и при работе с объектами `Transients`.
-
-`PostMeta` созданы для работы с дополнительной информацией постов. В отличие от `Options` и `Transients`, где для сохранения или получения значения достаточно указать название (имя), в `PostMeta` необходимо дополнительно задать ID поста, с которым вы работаете.
 
 ## Components. Options and Settings
 
