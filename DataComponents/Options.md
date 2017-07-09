@@ -41,3 +41,7 @@ class YourOption extends AbstractOption {
 $myOption->updateValue('new value', boolean $autoload);
 ```
 Несмотря на это лучше задавать параметр автозагрузки внутри `__constructor()`.
+
+## Settings
+
+Классы Settings предназначены для связывания Options и WordPress Settings API. В настоящее время они находятся в разработке.  

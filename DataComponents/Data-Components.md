@@ -8,7 +8,7 @@ Data Components are the components which work with data. WP Kit включает
   * [Data Transformers](Data-Transformers)
   * Components
     * [Options (+ Settings)](Options)
-    * PostMeta
+    * [PostMeta](PostMeta)
     * Transients
   * Predefined types of values (objects)
     * Abstract
