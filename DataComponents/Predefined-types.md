@@ -2,8 +2,6 @@
 
 Мы рассмотрим пример с использование `Option`, но другие типы работают аналогичным образом.
 
-## Bool
-
 ```php
 namespace YourName\YourProduct\Options;
 
@@ -24,39 +22,13 @@ class YourOption extends BoolOption {
 
 В результате этого при вызове `get()` вы всегда будете получать `bool` тип переменных, если он возвращается из WordPress.
 
-## DateTime
+Вместо `BoolOption` можно использовать и другие классы:
 
-```php
-namespace YourName\YourProduct\Options;
-
-use Korobochkin\WPKit\Options\Special\DateTimeOption;
-
-class YourOption extends DateTimeOption {
-
-  public function __constructor() {
-    parent::__constructor();
-    $this
-      ->setName('your_product_prefix_your_option')
-  }
-}
-```
-
-## Numeric
-
-```php
-namespace YourName\YourProduct\Options;
-
-use Korobochkin\WPKit\Options\Special\NumericOption;
-
-class YourOption extends NumericOption {
-
-  public function __constructor() {
-    parent::__constructor();
-    $this
-      ->setName('your_product_prefix_your_option')
-  }
-}
-```
+  * AbstractArrayOption
+  * AbstractStringOption
+  * BoolOption
+  * DateTimeOption
+  * NumericOption
 
 ## ❗ Использование DataTransformers
 
