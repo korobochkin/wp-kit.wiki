@@ -2,7 +2,7 @@ Data Components are the components which work with data. WP Kit включает
 
 ## Subsections
 
-  * [Getting, saving, deleting values](Getting-and-saving-values)
+  * [Getting, saving, deleting values](Getting,-saving-and-deleting-values)
   * [Validation and Constraints](Validation-and-Constraints)
   * [Default values](Default-values)
   * [Data Transformers](Data-Transformers)
