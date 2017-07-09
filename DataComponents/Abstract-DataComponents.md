@@ -11,6 +11,8 @@
 > * `Korobochkin\WPKit\PostMeta\PostMeta`
 > * `Korobochkin\WPKit\Transients\Transient`
 >
+> Или используйте [DummyBuildConstraintTrait](https://github.com/korobochkin/wp-kit/blob/master/source/DataComponents/Traits/DummyBuildConstraintTrait.php), чтобы автоматически пустой `buildConstraint()`.
+>
 > С их помощью можно задавать Constraints динамически или обойтись без них вовсе. 
  
 ## Options
