@@ -6,10 +6,11 @@
 > Кроме абстрактных классов вы можете самостоятельно спроектировать необходимый компонент используя Traits. Вы можете найти Traits и более низкоуровневые абстрактные классы и интерфейсы для DataComponents в [`source/DataComponents`](https://github.com/korobochkin/wp-kit/tree/master/source/DataComponents) папке.
 
 > **Dummy Components**  
-> Если вы не хотите описывать методы `buildConstraint()`, то лучше использовать следующие классы:
+> Если вы не хотите описывать методы `buildConstraint()` или создаете компоненты на лету, то лучше использовать следующие классы:
 > * `Korobochkin\WPKit\Options\Option`
 > * `Korobochkin\WPKit\PostMeta\PostMeta`
 > * `Korobochkin\WPKit\Transients\Transient`
+> С их помощью можно задавать Constraints динамически или обойтись без них вовсе. 
  
 ## Options
 
