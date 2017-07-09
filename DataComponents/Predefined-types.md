@@ -24,11 +24,11 @@ class YourOption extends BoolOption {
 
 Вместо `BoolOption` можно использовать и другие классы:
 
-  * AbstractArrayOption
-  * AbstractStringOption
-  * BoolOption
-  * DateTimeOption
-  * NumericOption
+  * `AbstractArrayOption`
+  * `AbstractStringOption`
+  * `BoolOption`
+  * `DateTimeOption`
+  * `NumericOption`
 
 ## ❗ Использование DataTransformers
 
