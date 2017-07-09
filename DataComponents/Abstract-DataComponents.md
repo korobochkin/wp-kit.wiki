@@ -4,24 +4,106 @@
 
 > 🤘⚒
 > Кроме абстрактных классов вы можете самостоятельно спроектировать необходимый компонент используя Traits. Вы можете найти Traits и более низкоуровневые абстрактные классы и интерфейсы для DataComponents в [`source/DataComponents`](https://github.com/korobochkin/wp-kit/tree/master/source/DataComponents) папке.
+
+> **Dummy Components**  
+> Если вы не хотите описывать методы `buildConstraint()`, то лучше использовать следующие классы:
+> * `Korobochkin\WPKit\Options\Option`
+> * `Korobochkin\WPKit\PostMeta\PostMeta`
+> * `Korobochkin\WPKit\Transients\Transient`
  
 ## Options
 
+Для опций необходимо лишь установить имя в конструкторе и implement `buildConstraint()`. Также вы можете указать autoload. По умолчанию установлено `true`, что подходит для большинства случаев.
+
 ```php
+namespace YourName\YourProduct\Options;
+
 use Korobochkin\WPKit\Options\AbstractOption;
 
+class YourOption extends AbstractOption {
+
+  public function __constructor() {
+    $this
+      ->setName('your_product_prefix_your_option')
+
+      // Autoload is true by default
+      // and calling with true is unnecessary
+      // but you can set false here.
+      ->setAutoload(true);
+  }
+
+  public function buildConstraint() {
+    return array(
+      new Constraints\NotNull(),
+      new Constraints\Length(array(
+        'min' => 2,
+        'max' => 10,
+        'minMessage' => 'Your custom message for min error.',
+        'maxMessage' => 'Your custom message for max error.',
+      )),
+    );
+  }
+}
 ```
 
 ## Post Meta
 
-```php
-use Korobochkin\WPKit\Options\AbstractOption;
+Укажите имя вашего PostMeta и все! Параметр видимости по умолчанию `false`, что необходимо для большинства случаев. Но вы также можете сделать ваш PostMeta видимым задав `true`. 
 
+```php
+namespace YourName\YourProduct\PostMeta;
+use Korobochkin\WPKit\PostMeta\AbstractPostMeta;
+
+class YourPostMeta extends AbstractPostMeta {
+
+  public function __constructor() {
+    $this
+      ->setName('your_product_prefix_your_post_meta')
+      ->setVisibility(true);
+  }
+
+  public function buildConstraint() {
+    return array(
+      new Constraints\NotNull(),
+      new Constraints\Length(array(
+        'min' => 2,
+        'max' => 10,
+        'minMessage' => 'Your custom message for min error.',
+        'maxMessage' => 'Your custom message for max error.',
+      )),
+    );
+  }
+}
 ```
 
 ## Transients
 
 ```php
-use Korobochkin\WPKit\Options\AbstractOption;
+namespace YourName\YourProduct\Transients;
 
+use Korobochkin\WPKit\Transients\AbstractTransient;
+
+class YourTransient extends AbstractTransient {
+
+  public function __constructor() {
+    $this
+      ->setName('your_product_prefix_your_transient')
+      
+      // Constants like HOUR_IN_SECONDS defined by WordPress core
+      // in wp-includes/default-constants.php.
+      ->setExpiration(HOUR_IN_SECONDS);
+  }
+
+  public function buildConstraint() {
+    return array(
+      new Constraints\NotNull(),
+      new Constraints\Length(array(
+        'min' => 2,
+        'max' => 10,
+        'minMessage' => 'Your custom message for min error.',
+        'maxMessage' => 'Your custom message for max error.',
+      )),
+    );
+  }
+}
 ```
