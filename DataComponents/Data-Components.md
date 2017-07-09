@@ -6,11 +6,8 @@ Data Components are the components which work with data. WP Kit включает
   * [Validation and Constraints](Validation-and-Constraints)
   * [Default values](Default-values)
   * [Data Transformers](Data-Transformers)
+    * [Abstract](Abstract-DataComponents)
     * [Predefined types. String, Array, Numeric, Bool, DateTime](Predefined-types)
-      * [Abstract (string or array)](Abstract-DataComponents)
-      * Numeric (for integer and floats)
-      * Bool
-      * DateTime
   * [Components](Different-DataComponents)
     * [Options (+ Settings)](Options)
     * [PostMeta](PostMeta)
