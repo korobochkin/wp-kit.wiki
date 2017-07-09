@@ -117,6 +117,5 @@ $myOption
   ->setLocalValue(null)
 
   // Resetting default value
-  ->setDefaultValue(null)
-;
+  ->setDefaultValue(null);
 ```
