@@ -3,7 +3,7 @@
 Основная идея этих классов в том, что они «чистые» по умолчанию и не имеют никаких заранее заданных атрибутов. Благодаря этому вам не прийдется сбрасывать что-либо.
 
 > 🤘⚒
-> Кроме абстрактных классов вы можете самостоятельно спроектировать необходимый компонент используя Traits. Вы можете найти Traits и более низкоуровневые абстрактные классы и интерфейсы для DataComponents в [`source/DataComponents`](https://github.com/korobochkin/wp-kit/tree/master/source/DataComponents) папке.
+> Кроме абстрактных классов вы можете самостоятельно спроектировать необходимый компонент используя Traits. Вы можете найти Traits и более низкоуровневые абстрактные классы и интерфейсы для DataComponents в [`source/DataComponents`](https://github.com/korobochkin/wp-kit/tree/master/source/DataComponents).
 
 > **Dummy Components**  
 > Если вы не хотите описывать методы `buildConstraint()` или создаете компоненты на лету, то лучше использовать следующие классы. С их помощью можно задавать Constraints динамически или обойтись без них вовсе.
@@ -11,11 +11,11 @@
 > * `Korobochkin\WPKit\PostMeta\PostMeta`
 > * `Korobochkin\WPKit\Transients\Transient` 
 >
-> Или используйте [DummyBuildConstraintTrait](https://github.com/korobochkin/wp-kit/blob/master/source/DataComponents/Traits/DummyBuildConstraintTrait.php), чтобы автоматически пустой `buildConstraint()`.
+> Или используйте [DummyBuildConstraintTrait](https://github.com/korobochkin/wp-kit/blob/master/source/DataComponents/Traits/DummyBuildConstraintTrait.php), чтобы создать пустую `buildConstraint()`.
  
 ## Options
 
-Для опций необходимо лишь установить имя в конструкторе и implement `buildConstraint()`. Также вы можете указать autoload. По умолчанию установлено `true`, что подходит для большинства случаев.
+Для опций необходимо лишь установить имя в конструкторе и описать функцию `buildConstraint()`. Также вы можете указать autoload. По умолчанию установлено `true`, что подходит для большинства случаев.
 
 ```php
 namespace YourName\YourProduct\Options;
@@ -50,7 +50,7 @@ class YourOption extends AbstractOption {
 
 ## Post Meta
 
-Укажите имя вашего PostMeta и все! Параметр видимости по умолчанию `false`, что необходимо для большинства случаев. Но вы также можете сделать ваш PostMeta видимым задав `true`. 
+Укажите имя вашего PostMeta и все! Параметр видимости по умолчанию `false`, что необходимо для большинства случаев. Но вы также можете сделать ваш PostMeta видимым задав `true`. Видимость влияет на то, будет ли видно содержимое Post Meta в специальном Meta Box от WordPress. Скрытые Post Meta автоматически получают символ `_` перед названием, что позволяет их скрыть в WordPress. 
 
 ```php
 namespace YourName\YourProduct\PostMeta;
@@ -79,6 +79,8 @@ class YourPostMeta extends AbstractPostMeta {
 ```
 
 ## Transients
+
+Для Transients вы можете дополнительно задавать время экспирации в секундах.
 
 ```php
 namespace YourName\YourProduct\Transients;

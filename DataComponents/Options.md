@@ -1,7 +1,5 @@
 Options and Settings классы созданы для работы с опциями и настройками и, в большинстве случаев используются в плагинах.
 
-## Options
-
 Как и в других DataComponents вы можете создавать отдельные классы, описывающие отдельные опции. Все необходимые параметры можно описывать в методе `__constructor()`. Необходимо лишь установить имя в конструкторе и implement `buildConstraint()`. Также вы можете указать autoload. По умолчанию установлено `true`, что подходит для большинства случаев.
 
 ```php
@@ -38,10 +36,10 @@ class YourOption extends AbstractOption {
 Кроме стандартного метода `flush()` вы можете использовать метод `updateValue()`, который позволяет указывать два аргумента.
 
 ```php
-$myOption->updateValue('new value', boolean $autoload);
+$myOption->updateValue(mixed 'new value', boolean $autoload);
 ```
 Несмотря на это лучше задавать параметр автозагрузки внутри `__constructor()`.
 
 ## Settings
 
-Классы Settings предназначены для связывания Options и WordPress Settings API. В настоящее время они находятся в разработке.  
+Классы Settings предназначены для связывания Options и WordPress Settings API.
