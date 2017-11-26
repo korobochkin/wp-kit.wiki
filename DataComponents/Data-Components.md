@@ -2,17 +2,17 @@ Data Components works with data. WP Kit включает в себя набор 
 
 ## Subsections
 
-  * +[Getting, saving, deleting values](Getting,-saving-and-deleting-values)
-  * +[Validation and Constraints](Validation-and-Constraints)
-  * +[Default values](Default-values)
-  * +[Data Transformers](Data-Transformers)
+  * [Getting, saving, deleting values](Getting,-saving-and-deleting-values)
+  * [Validation and Constraints](Validation-and-Constraints)
+  * [Default values](Default-values)
+  * [Data Transformers](Data-Transformers)
   * [Abstract](Abstract-DataComponents)
-    * +[Predefined types. String, Array, Numeric, Bool, DateTime](Predefined-types)
+    * [Predefined types. String, Array, Numeric, Bool, DateTime](Predefined-types)
   * Components
-    * +[Options (+ Settings)](Options)
-    * +[PostMetas](PostMetas)
-    * +[Transients](Transients)
-    * +[TermMetas](TermMetas)
+    * [Options (+ Settings)](Options)
+    * [PostMetas](PostMetas)
+    * [Transients](Transients)
+    * [TermMetas](TermMetas)
 
 ## Key issues which DataComponents solves
 
