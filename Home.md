@@ -2,15 +2,36 @@ Welcome to the WP Kit wiki!
 
 You can find here materials (documentation) for fully understand how WP Kit works and how you can use it right now in your projects.
 
-# Data Components
-* Options
-* Transients
-* PostMeta
+## [Data Components](Data-Components)
 
-## Data Transformers
+Инструменты для работы с любыми данными такими как Options, Transients, PostMetas, TermMetas.
 
-Objects which can transform your data in different types. For example you saving boolean `true` as '1' in the DB. The `BooleanToStringTransformer` transforms for you `true` into '1' and '1' to `true` then you retreiving value back from WordPress.
+## Almost Controllers
 
-## Special Data Components
+For simplify AJAX and webhooks HTTP requests and construct transparent API.
 
-Each data component have three special predefined types. Actually all of them (from Options, Transients and PostMeta) are the same. And difference with plain Option class in only it have predefined **Data Transfomer**, default value, and Constraints.
+*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+
+## Cron
+
+Для структурирования ваших Cron задач.
+
+*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+
+## Pages
+
+Для быстрого и простого создания страниц настроек и HTML форм.
+
+*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+
+## Plugins and Themes
+
+Для описывания своих собственных плагинов и тем. Теперь вы можете структурировать свой плагин или тему как отдельный компонент с сервисами.
+
+*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+
+## Utils
+
+Полезные функции, которые позволят не писать один и тот же код много раз.
+
+*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
