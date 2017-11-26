@@ -10,9 +10,9 @@ Data Components works with data. WP Kit включает в себя набор 
     * +[Predefined types. String, Array, Numeric, Bool, DateTime](Predefined-types)
   * Components
     * +[Options (+ Settings)](Options)
-    * [PostMetas](PostMetas)
-    * [Transients](Transients)
-    * [TermMetas](TermMetas)
+    * +[PostMetas](PostMetas)
+    * +[Transients](Transients)
+    * +[TermMetas](TermMetas)
 
 ## Key issues which DataComponents solves
 
