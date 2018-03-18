@@ -1,34 +1,38 @@
 Welcome to the WP Kit wiki!
 
-You can find here materials (documentation) for fully understand how WP Kit works and how you can use it right now in your projects.
-
-## [Data Components](Data-Components)
-
-Инструменты для работы с любыми данными такими как Options, Transients, PostMetas, TermMetas.
+WP Kit is a library which makes your plugin and theme development more faster and stable.
 
 ## Almost Controllers
 
-For simplify AJAX and webhooks HTTP requests and construct transparent API.
-
-*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+Handle AJAX and HTTP requests for transparent API of any size.
 
 ## Cron
 
-Для структурирования ваших Cron задач.
+Cron events in single place without chaos.
 
-*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+## [Data Components](Data-Components)
+
+Collect, validate, operate and save any data inside Options, Transients, Post Metas, Term Metas.
+
+## Meta Boxes
+
+Create your meta boxes with Twig, Symfony Forms in OOP way.
+
+## Notices
+
+Describe your notice by single class and transparent logic of showing/hiding.
 
 ## Pages
 
-Для быстрого и простого создания страниц настроек и HTML форм.
-
-*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+Plugin and theme settings pages with Symfony Forms, Twig, DI containers and services.
 
 ## Plugins and Themes
 
-Для описывания своих собственных плагинов и тем. Теперь вы можете структурировать свой плагин или тему как отдельный компонент с сервисами.
+Your plugin and theme functionality in single class which extremely simple to use.
 
-*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+## Runners
+
+Connects WordPress with OOP world.
 
 ## Utils
 
