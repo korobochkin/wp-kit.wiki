@@ -1,5 +1,3 @@
-Welcome to the WP Kit wiki!
-
 WP Kit is a library which makes your plugin and theme development more faster and stable.
 
 ## Almost Controllers
@@ -33,6 +31,10 @@ Your plugin and theme functionality in single class which extremely simple to us
 ## Runners
 
 Connects WordPress with OOP world.
+
+## Scripts & Styles
+
+Enqueue and register all your scripts and styles in single service which can be used in Pages.
 
 ## Utils
 
