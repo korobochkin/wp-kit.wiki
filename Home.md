@@ -46,6 +46,4 @@ Delete all data after your plugin or theme on uninstall.
 
 ## Utils
 
-Полезные функции, которые позволят не писать один и тот же код много раз.
-
-*Документация для этого компонента еще не написана, но вы можете самостоятельно изучить исходный код компонента.*
+Helpful functions which can save time while developing.
