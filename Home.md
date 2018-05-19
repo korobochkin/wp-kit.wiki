@@ -10,21 +10,21 @@ If you a fan of learning by reading source code then you can have a look at [Set
 
 ## Available components
 
-* Almost Controllers
+* Almost Controllers  
   Handles AJAX and HTTP requests in controllers which uses Dependency Injection container and services.
-* Cron
+* Cron  
   WordPress Cron events.
-* [Options, Post and Term Meta, Transients](Data-Components)
+* [Options, Post and Term Meta, Transients](Data-Components)  
   Validate, save and retrieve any data with *Data Transformers*.
-* Pages, Notices and Meta Boxes
+* Pages, Notices and Meta Boxes  
   Settings pages with Symfony Forms, Twig and more.
-* Plugins and Themes
+* Plugins and Themes  
   Main classes for plugins and themes which set up most of filters and actions.
-* Scripts & Styles
+* Scripts & Styles  
   Enqueue and register scripts and styles in single service.
-* Translations
+* Translations  
   Load translations for your plugin and themes.
-* Uninstall
+* Uninstall  
   Delete all data after your plugin or theme on uninstall.
-* Utils
+* Utils  
   Helpful functions which can save time while developing.
