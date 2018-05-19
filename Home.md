@@ -1,4 +1,12 @@
-WP Kit is a library which makes your plugin and theme development more faster and stable.
+WP Kit is a library for truly Object Oriented Programming with WordPress. It allows to work with Symfony, Twig, Composer.
+
+The library includes many classes and interfaces which describes WordPress things such as options, post metas, admin pages, WP cron events, notices and more.
+
+As a result you can create plugin or theme where no mess in code – options, notices, admin pages placed in individual folders and available as services from Dependency Injection container.
+
+## How to start?
+
+If you a fan of learning by reading source code then you can have a look at [Setka Editor](https://wordpress.org/plugins/setka-editor/) and [Setka Workflow](https://wordpress.org/plugins/setka-workflow/) plugins which uses WP Kit. Usage for themes is similar to plugins (but you need to use `Theme` class instead of `Plugin` for describe your theme).
 
 ## Almost Controllers
 
